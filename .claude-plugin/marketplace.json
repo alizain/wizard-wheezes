@@ -1,0 +1,13 @@
+{
+	"name": "eightzerothree",
+	"owner": {
+		"name": "803 Inc"
+	},
+	"plugins": [
+		{
+			"description": "utilities",
+			"name": "utils",
+			"source": "./plugins/utils"
+		}
+	]
+}

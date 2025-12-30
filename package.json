@@ -1,0 +1,21 @@
+{
+	"name": "wizard-wheezes",
+	"version": "0.1.0",
+	"description": "Development toolkit for Claude plugins and skills",
+	"type": "module",
+	"private": true,
+	"scripts": {
+		"scrape:tailwind-ui": "tsx scrapers/tailwind-ui/scraper.ts",
+		"scrape:shadcn": "tsx scrapers/shadcn/scraper.ts",
+		"typecheck": "tsc --noEmit"
+	},
+	"devDependencies": {
+		"@types/mdast": "^4.0.4",
+		"@types/node": "^22.10.2",
+		"playwright": "^1.49.1",
+		"remark-parse": "^11.0.0",
+		"tsx": "^4.19.2",
+		"typescript": "^5.7.2",
+		"unified": "^11.0.5"
+	}
+}

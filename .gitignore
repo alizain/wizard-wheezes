@@ -1,0 +1,16 @@
+node_modules/
+dist/
+
+# Auth state from scrapers (contains session data)
+auth-state.json
+
+# OS
+.DS_Store
+
+# Editor
+.idea/
+*.swp
+*.swo
+
+# Debug
+*.log
